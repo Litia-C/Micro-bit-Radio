@@ -1,6 +1,19 @@
 
 > Abra esta pagina en [https://litia-c.github.io/Micro-bit-Radio/](https://litia-c.github.io/Micro-bit-Radio/)
 
+# Instrucciones
+## Controles
+* A -> Envía un Adiós
+* B -> Envía un Hola
+* AGITAR -> Envía un número aleatorio
+
+## Funciones
+* Al enviar un mensaje el receptor reaccionará
+* Al enviar un número el recepto reaccionará en función de si su número aleatorio es mayor, menor o igual
+  * Mayor: Feliz
+  * Menor: Enfadado
+  * Igual: Neutralidad   
+
 ## Usar como extensión
 
 Este repositorio puede ser añadido como una **extensión** en MakeCode.
